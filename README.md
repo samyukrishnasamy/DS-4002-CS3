@@ -176,6 +176,7 @@ DS-4002-CS3
 ## Troubleshooting Tips
 
 If anything goes wrong while running the notebooks, here are common issues and how to fix them.
+---
 
 ### FileNotFoundError (most common)
 
@@ -192,6 +193,7 @@ This usually happens when a notebook cannot locate a dataset.
 If your file paths are different, update the path strings inside the notebook cells.
 
 Tip: Paths are relative to the repository root. Make sure you launch Jupyter from the top-level folder.
+---
 
 ### Environment or dependency issues
 
@@ -208,6 +210,7 @@ pip install -r requirements.txt
 Restart the Jupyter kernel and re-run all cells.
 
 If that does not work, run pip install for all the requirements at the top of each file in the SCRIPTS folder.
+---
 
 ### Columns not found (KeyError)
 Your scripts expect two columns named:
@@ -217,6 +220,7 @@ Label and SMS_Message
 Open the CSV file and confirm column names.
 
 If they differ (for example, lowercase names), rename them manually or adjust the code in 02_data_clean.ipynb.
+---
 
 ### Stratification Errors in Splitting Notebook
 
@@ -229,6 +233,7 @@ ValueError: The least populated class has only 1 member
 Confirm that the cleaned dataset (sms_clean.csv) has at least one spam and one ham message.
 
 If you accidentally cleaned away too many rows, re-run the cleaning notebook without modifying filters.
+---
 
 ### Oversampling error (RandomOverSampler)
 
@@ -238,6 +243,7 @@ If oversampling is incorrectly applied to validation or test sets, you may see m
 
 Ensure only the training set is oversampled.
 Inside 04_train.ipynb, oversampling must occur after splitting and before fitting the model.
+---
 
 ### Unexpectedly low test performance
 
@@ -256,6 +262,7 @@ Missing stratification during splitting
 Re-run notebooks in the correct order
 
 Confirm that TF-IDF vectorization happens inside the model pipeline
+---
 
 ### Confusion matrix mismatch (wrong orientation)
 
@@ -264,6 +271,7 @@ If confusion matrix labels look reversed:
 #### Fix:
 
 Ensure labels=['ham','spam'] or whatever mapping you use is consistent between training and evaluation.
+---
 
 ### Notebook ran out of order
 
@@ -282,6 +290,7 @@ Follow the correct sequence in the README:
 3. 03 split
 4. 04 train
 5. 05 test
+---
 
 ### Jupyter cannot find modules like imblearn
 
@@ -289,12 +298,13 @@ Install missing packages:
 ```bash
 pip install imbalanced-learn
 ```
+---
 
 ### Saved model cannot be loaded
 
 If loading logreg.joblib fails:
 
-### Fix:
+#### Fix:
 
 Delete the file inside ../OUTPUT/04_Training_Results
 
