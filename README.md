@@ -316,3 +316,12 @@ If loading logreg.joblib fails:
 Delete the file inside ../OUTPUT/04_Training_Results
 
 Re-run 04_train.ipynb to regenerate a compatible version using your current environment.
+
+## References
+[1] M. Mishra, “NLP-Text-Classification — Binary Classification using TF-IDF,” ReadyTensor.ai. Accessed: Dec. 7, 2025. [Online]. Available: https://app.readytensor.ai/publications/nlp-text-classification-binary-classification-using-tf-idf-rrtjoVv5MGXh
+[2] “Safeguarding Your Digital World: Cybersecurity and the Battle Against Spam Text Messages,” UtahTrooper.com. Accessed: Dec. 7, 2025. [Online]. Available: https://www.utahtrooper.com/safeguarding-your-digital-world-cybersecurity-and-the-battle-against-spam-text-messages/
+[3] C. Ellis and R. Brandl, “Spam Statistics 2025: New Data on Junk Email, AI Scams & Phishing,” EmailToolTester, Oct. 16, 2024. [Online]. Available: https://www.emailtooltester.com/en/blog/spam-statistics/ [Accessed: Sept. 12, 2025].
+[4] T. Almeida and J. M. Hidalgo, “SMS Spam Collection [Dataset],” UCI Machine Learning Repository. [Online]. Available: https://archive.ics.uci.edu/dataset/228/sms+spam+collection [Accessed: Sept. 12, 2025].
+[5] V. Metsis, I. Androutsopoulos, and G. Paliouras, “Spam Filtering with Naive Bayes – Which Naive Bayes?” in Proc. CEAS 2006 – The Third Conf. on Email and Anti-Spam, Mountain View, CA, USA, Jul. 27-28, 2006. [Online]. Available: https://www.researchgate.net/publication/221650814_Spam_Filtering_with_Naive_Bayes_-_Which_Naive_Bayes [Accessed: Sept. 12, 2025].
+[6] M. F. Johari, K. L. Chiew, A. R. Hosen, K. S. C. Yong, A. Shahid Khan, I. A. Abbasi, et al., “Key insights into recommended SMS spam detection datasets,” Scientific Reports, vol. 15, Art. no. 8162, Mar. 2025. [Online]. Available: https://www.nature.com/articles/s41598-025-92223-1 [Accessed: Sept. 12, 2025].
+[7] “Logistic Regression in Machine Learning,” GeeksforGeeks. [Online]. Available: https://www.geeksforgeeks.org/machine-learning/understanding-logistic-regression/ [Accessed: Sept. 12, 2025].
