@@ -4,6 +4,22 @@
 
 This README is your guide for understanding the project, navigating the repository, and reproducing the full SMS spam classification pipeline. Please read through it carefully before running any scripts.
 
+## Quick Start (Read This First)
+
+To reproduce the full SMS spam classification workflow, run the notebooks in this exact order:
+
+01_exploratory_data_clean.ipynb
+
+02_data_clean.ipynb
+
+03_splitting_dataset.ipynb
+
+04_train.ipynb
+
+05_eval_tests.ipynb
+
+All datasets, cleaned files, model artifacts, and evaluation outputs will be created automatically in the appropriate folders as you run each notebook.
+
 ### To get started:
 1. Look at the Folder Structure section
 This shows you exactly where each file lives in the repository. Understanding what data, scripts, and outputs exist will help you follow the workflow smoothly.
@@ -31,7 +47,7 @@ A logistic regression model trained on TF-IDF features will achieve high accurac
 
 To what extent can a TF-IDF based logistic regression model correctly classify SMS messages as spam or legitimate compared to baseline classification models?
 
-## Software and Platform
+## Software Requirements
 ### Languages and Tools
 * Python 3.11
 * Jupyter Notebook for exploration, preprocessing, modeling, and evaluation
@@ -43,7 +59,7 @@ To what extent can a TF-IDF based logistic regression model correctly classify S
 * matplotlib / seaborn: visualizations and diagnostics
 * joblib: saving and loading trained pipelines
 
-### Platform
+### Environment
 * Development performed on Jupyter Notebook (macOS).
 * The pipeline runs on macOS, Windows, or Linux with dependencies installed.
 
@@ -112,8 +128,8 @@ DS-4002-CS3
 ### Data locations (already in the repo)
 - `../DATA/original_dataset/SMSSpamCollection` → raw text  
 - `../DATA/original_dataset_csv/SMSSpamCollection.csv` → raw CSV  
-- `../DATA/clean/SMSSpamCollection` → cleaned dataset  
-- `../DATA/splits/SMSSpamCollection.csv` → test/train/validation training data splits 
+- `../DATA/clean/sms_clean.csv` → cleaned dataset  
+- `../DATA/splits/train.csv, val.csv, test.csv` → test/train/validation training data splits 
 
 > All scripts expect columns: **Label, SMS_Message**
 
