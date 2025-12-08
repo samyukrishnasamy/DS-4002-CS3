@@ -8,18 +8,21 @@ This README is your guide for understanding the project, navigating the reposito
 
 To reproduce the full SMS spam classification workflow, run the notebooks in this exact order:
 
-01_exploratory_data_clean.ipynb
+1. 01_exploratory_data_clean.ipynb
 
-02_data_clean.ipynb
+2. 02_data_clean.ipynb
 
-03_splitting_dataset.ipynb
+3. 03_splitting_dataset.ipynb
 
-04_train.ipynb
+4. 04_train.ipynb
 
-05_eval_tests.ipynb
+5. 05_eval_tests.ipynb
 
 All datasets, cleaned files, model artifacts, and evaluation outputs will be created automatically in the appropriate folders as you run each notebook.
 
+If you need more help, refer to the rest of this README, which includes the complete project structure, detailed reproduction steps, and troubleshooting tips.
+
+## Understanding the Repository
 ### To get started:
 1. Look at the Folder Structure section
 This shows you exactly where each file lives in the repository. Understanding what data, scripts, and outputs exist will help you follow the workflow smoothly.
@@ -32,12 +35,12 @@ The notes at the end highlight common pitfalls such as incorrect stratification,
 
 By reading these sections first, you will understand how the project is organized, what each component does, and how to replicate the final model performance with confidence.
 
-## Goals and Theories of Original Project
+## Project Background
 ### Motivation and Context
 
-SMS spam remains one of the most common ways attackers attempt to steal personal information, send malicious links, or pressure individuals into providing sensitive data. Students frequently receive suspicious texts about package deliveries, banking issues, prize winnings, or account lockouts. These messages often look legitimate, and it can be difficult to distinguish a harmless notification from a phishing attempt.
+SMS spam is one of the most common ways attackers try to trick people into giving away personal information or clicking harmful links. Students often receive texts claiming there is a package waiting, a bank problem, a prize to claim, or an account that is about to be locked. These messages can look real, which makes it hard to quickly tell the difference between a normal notification and a phishing attempt.
 
-Machine learning provides a scalable way to detect harmful messages. By transforming raw text into numerical features and training a classification model, we can identify patterns associated with spam messages. This project investigates whether TF-IDF based text representations combined with logistic regression can accurately classify SMS messages and outperform simpler baseline models.
+Machine learning can help by automatically spotting patterns in harmful messages. If we turn the text of each message into numbers and train a model on those patterns, it can learn to recognize which messages look like spam. In this project, we test whether using TF-IDF to represent text, combined with a logistic regression classifier, can accurately classify SMS messages and perform better than simpler baseline models.
 
 ### Hypothesis
 
